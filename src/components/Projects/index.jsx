@@ -9,24 +9,28 @@ import Rounded from '../../common/RoundedButton';
 
 const projects = [
   {
-    title: "C2 Montreal",
-    src: "c2montreal.png",
-    color: "#000000"
+    title: "Kostzy",
+    src: "kostzy.png",
+    color: "#1a1a2e",
+    tag: "Co-living Platform"
   },
   {
-    title: "Office Studio",
-    src: "officestudio.png",
-    color: "#8C8C8C"
+    title: "Foodieku",
+    src: "foodieku.png",
+    color: "#2d4a22",
+    tag: "F&B Marketplace"
   },
   {
-    title: "Locomotive",
-    src: "locomotive.png",
-    color: "#EFE8D3"
+    title: "Sewa Propertiku",
+    src: "sewa.png",
+    color: "#2a1f3d",
+    tag: "Property Rental"
   },
   {
-    title: "Silencio",
-    src: "silencio.png",
-    color: "#706D63"
+    title: "OpsGuide",
+    src: "opsguide.png",
+    color: "#1c2b3a",
+    tag: "Workflow Automation"
   }
 ]
 
@@ -81,7 +85,7 @@ export default function Home() {
     <div className={styles.body}>
       {
         projects.map( (project, index) => {
-          return <Project index={index} title={project.title} manageModal={manageModal} key={index}/>
+          return <Project index={index} title={project.title} tag={project.tag} manageModal={manageModal} key={index}/>
         })
       }
     </div>
